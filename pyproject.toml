@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yandu"
+version = "0.1.0"
+description = "验毒：MCP 攻击面向量无害演示与防御检测工具箱（MasterMCP 轻量化复刻）"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "tanbopiao"}]
+keywords = ["mcp", "security", "audit", "prompt-injection", "defense"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+
+[project.scripts]
+yandu = "yandu:main"
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/yandu"
+
+[tool.setuptools]
+py-modules = ["yandu"]
