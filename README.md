@@ -19,6 +19,15 @@ python yandu.py scan mcp.json         # 扫描 MCP 配置（JSON 自动按配置
 yandu serve                           # stdio MCP 服务
 ```
 
+## Agent 一键接入
+
+```bash
+pip install yandu           # 或直接 python yandu.py
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## MCP 工具
 
 | 工具 | 用途 |
